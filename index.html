@@ -81,7 +81,7 @@ body:not(.wb-enabled) .wb-toggle,body:not(.wb-enabled) #mWbToggleM{display:none!
   background-size:24px 24px}
 .papergrain{position:absolute;inset:0;pointer-events:none;opacity:.5;
   background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.16) 0 2px,transparent 2px 7px)}
-.world{position:absolute;left:0;top:0;width:7600px;height:3100px;transform-origin:0 0;will-change:transform}
+.world{position:absolute;left:0;top:0;width:7600px;height:3100px;transform-origin:0 0}
 .doodles{position:absolute;inset:0;width:7600px;height:3100px;overflow:visible;pointer-events:none}
 .decor{position:absolute;inset:0;width:7600px;height:3100px;pointer-events:none}
 .canvas-layers{position:absolute;inset:0;width:7600px;height:3100px;pointer-events:none}
@@ -595,10 +595,9 @@ body.editing .sticker-el:hover .st-tools,body.editing .sticker-el:focus-within .
 .kinetic-slot.swap-out{opacity:0;transform:translateY(-8px)}
 .kinetic-slot.swap-in{opacity:0;transform:translateY(8px)}
 
-/* 2. 当前泳道连接线流动微光 */
-@keyframes dashFlow{from{stroke-dashoffset:30}to{stroke-dashoffset:0}}
-.doodles path.lane-flow{animation:dashFlow 2.6s linear infinite;stroke:#D97757;opacity:.85}
-.doodles path.lane-idle{opacity:.38}
+/* 2. 当前泳道连接线高亮（静态零重绘，大幅降低内存与 GPU 占用） */
+.doodles path.lane-flow{stroke:#D97757;opacity:.88;stroke-width:2.3}
+.doodles path.lane-idle{opacity:.35}
 
 /* 3. 画板聚焦错峰浮现 */
 @keyframes riseIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
@@ -657,6 +656,14 @@ body.editing .sticker-el:hover .st-tools,body.editing .sticker-el:focus-within .
   justify-content:space-between;padding:0 16px;font-size:12px;color:var(--ink2);border-bottom:1px solid var(--line)}
 .embed-frame-wrap iframe{flex:1;width:100%;border:0}
 .embed-loading{position:absolute;inset:0;display:grid;place-items:center;font:12px var(--sans);color:var(--muted)}
+/* 独立顶层剧场视频播放器（脱离画布缩放层，解决 PC 有声无画与手机兼容） */
+.video-modal-wrap{width:min(1000px,94vw);background:#161412;border-radius:12px;overflow:hidden;
+  box-shadow:0 24px 68px rgba(0,0,0,.55);display:flex;flex-direction:column}
+.video-modal-bar{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;
+  background:#221F1C;color:#F4EFE6;font-size:13px;border-bottom:1px solid rgba(255,255,255,.08)}
+.video-modal-bar button{background:rgba(255,255,255,.14);color:#fff;padding:5px 12px;border-radius:7px;font-size:12px}
+.video-modal-bar button:hover{background:var(--orange)}
+.video-modal-wrap video{width:100%;max-height:78vh;background:#000;display:block}
 
 /* ---------- 手机 ---------- */
 .mobile{display:none;padding:84px 16px 104px;background:var(--paper);max-width:100%;overflow-x:hidden}
@@ -907,6 +914,12 @@ body.editing .sticker-el:hover .st-tools,body.editing .sticker-el:focus-within .
   <button class="lb-nav" id="lbNext" title="下一张">›</button>
   <div class="lb-cap" id="lbCap" style="display:none"></div>
 </div>
+<div class="overlay" id="videoOverlay">
+  <div class="video-modal-wrap">
+    <div class="video-modal-bar"><span id="vTitle">视频播放</span><button id="vClose">关闭 ✕</button></div>
+    <video id="vPlayer" controls playsinline webkit-playsinline preload="metadata"></video>
+  </div>
+</div>
 <div class="overlay" id="embedOverlay">
   <button class="emb-close" id="embClose">关闭 ✕</button>
   <div class="embed-frame-wrap">
@@ -1118,7 +1131,7 @@ function mediaHTML(s){
     return `<span class="media-tag">作品图 · 共 ${s.shots.length} 张 · 点击放大${editMode?' · 拖图可换封面':''}</span>
       ${cats}
       <div class="gal-main"><img src="${s.shots[0]}" data-shot-idx="0" alt="${s.name}"${eimg('shots.0')}><span class="gal-count">1 / ${s.shots.length}</span></div>
-      <div class="gal-thumbs">${s.shots.map((p,i)=>`<img src="${p}" data-shot="${i}" data-gcat="${i<7?'render':'plan'}" class="${i===0?'on':''}" alt="图 ${i+1}"${eimg('shots.'+i)}>`).join('')}</div>`;
+      <div class="gal-thumbs">${s.shots.map((p,i)=>`<img src="${p}" loading="lazy" decoding="async" data-shot="${i}" data-gcat="${i<7?'render':'plan'}" class="${i===0?'on':''}" alt="图 ${i+1}"${eimg('shots.'+i)}>`).join('')}</div>`;
   }
   if(s.type==='video'){
     return `<span class="media-tag">视频 · 点开才载入</span>
@@ -1770,10 +1783,12 @@ document.addEventListener('click',e=>{
   if(play){
     e.preventDefault();e.stopPropagation();
     pauseAllVideos();
-    const stage=play.closest('.video-stage');
-    const v=document.createElement('video');
-    v.src=play.dataset.video;v.controls=true;v.autoplay=true;v.playsInline=true;v.preload='none';
-    stage.innerHTML='';stage.appendChild(v);
+    const vp=$('vPlayer');
+    $('vTitle').textContent=play.dataset.title||'视频播放';
+    vp.src=play.dataset.video;
+    $('videoOverlay').classList.add('on');
+    vp.load();
+    const p=vp.play();if(p&&p.catch)p.catch(()=>{});
     return;
   }
   /* 数字村民：在画板原地展开，界面不跳转（像视频那样就地打开） */
@@ -1850,6 +1865,13 @@ $('lbClose').onclick=()=>{$('lightbox').classList.remove('on');$('lbImg').src=''
 $('lbPrev').onclick=e=>{e.stopPropagation();lbStep(-1)};
 $('lbNext').onclick=e=>{e.stopPropagation();lbStep(1)};
 $('lightbox').onclick=e=>{if(e.target===$('lightbox'))$('lbClose').click()};
+function closeVideoModal(){
+  const vp=$('vPlayer');
+  try{vp.pause();vp.removeAttribute('src');vp.load();}catch(e){}
+  $('videoOverlay').classList.remove('on');
+}
+$('vClose').onclick=closeVideoModal;
+$('videoOverlay').onclick=e=>{if(e.target===$('videoOverlay'))closeVideoModal();};
 $('embClose').onclick=()=>{$('embedOverlay').classList.remove('on');$('embFrame').src='';};
 $('embedOverlay').onclick=e=>{if(e.target===$('embedOverlay'))$('embClose').click()};
 
@@ -2414,6 +2436,7 @@ document.addEventListener('keydown',e=>{
     return;
   }
   if(e.key==='Escape'){
+    if($('videoOverlay').classList.contains('on')){closeVideoModal();return;}
     if($('embedOverlay').classList.contains('on')){$('embClose').click();return;}
     if(overview){toggleOverview();return;}
     return;
