@@ -910,7 +910,7 @@ body.editing .sticker-el:hover .st-tools,body.editing .sticker-el:focus-within .
 <div class="overlay" id="embedOverlay">
   <button class="emb-close" id="embClose">关闭 ✕</button>
   <div class="embed-frame-wrap">
-    <div class="bar"><span id="embTitle">数字村民 · 互动网站</span><span>28MB · 本地加载，请稍候</span></div>
+    <div class="bar"><span id="embTitle">数字村民 · 互动网站</span><span>按需加载 · 点击角色可听配音</span></div>
     <iframe id="embFrame" title="数字村民互动网站"></iframe>
   </div>
 </div>
@@ -940,8 +940,8 @@ design:{
       title:'把村落的故事，<br>交给 8 个角色去讲',
       line:'<b>我的判断：</b>空间需要被记住的不是图纸，而是人和故事。这套互动网页是毕业设计的数字延展。',
       chips:['8 位 IP 角色','档案页','照片墙','AR 合影'],
-      edge:'内嵌的是可运行的离线单文件（28MB，点开才加载）。角色图与配音为 AI 辅助生成，交互结构与内容编排由我完成。',
-      embed:'assets/embed/digital-villagers.html', wall:VW, photo:'assets/cover2.jpg'},
+      edge:'内嵌的是可运行的互动网页（已拆分按需加载，首屏秒开，配音点播时加载）。角色图与配音为 AI 辅助生成，交互结构与内容编排由我完成。',
+      embed:'assets/embed/digital-villagers/index.html', wall:VW, photo:'assets/cover2.jpg'},
     {no:'03',short:'StudioLoft',name:'StudioLoft',type:'video',kicker:'室内渲染 · 漫游短片',
       title:'一间 loft，<br>从白模到漫游',
       line:'<b>我的判断：</b>我负责给方向、看结果、挑画面；渲染与漫游由 AI 直接产出。这里展示的是判断力，不是建模过程。',
@@ -1815,7 +1815,7 @@ function openEmbedInline(stage){
   const src=stage.dataset.embedStage,title=stage.dataset.title||'互动网站';
   const loading=document.createElement('div');
   loading.className='embed-loading';
-  loading.innerHTML='正在载入「'+title+'」<br><span style="font-size:10px;color:#A99A84">本地单文件约 28MB，首次打开稍候</span>';
+  loading.innerHTML='正在载入「'+title+'」<br><span style="font-size:10px;color:#A99A84">按需轻量化加载，请稍候</span>';
   stage.appendChild(loading);
   const t=document.createElement('iframe');
   t.className='embed-inline';t.title=title;
@@ -1838,7 +1838,7 @@ function openEmbedInline(stage){
      遮罩只在真正 onload 后移除。额外给一个"放大全屏"逃生口。 */
   const timer=setTimeout(()=>{
     if(settled)return;
-    loading.innerHTML='「'+title+'」还在加载（本地单文件约 28MB）<br>'+
+    loading.innerHTML='「'+title+'」还在加载中<br>'+
       '<span style="font-size:10px;color:#A99A84">网络较慢时请稍候，或点下方按钮单独打开</span><br>'+
       '<button type="button" data-embed-zoom style="margin-top:10px;background:#D97757;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:11px;cursor:pointer">⤢ 单独打开完整版</button>';
     showBar();

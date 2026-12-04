@@ -1,0 +1,152 @@
+﻿[
+    {
+        "role":  "qingrong",
+        "newLine":  1,
+        "oldFile":  "3.mp3",
+        "target":  "audio/qingrong/1.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "newLine":  2,
+        "oldFile":  "1.mp3",
+        "target":  "audio/qingrong/2.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "newLine":  3,
+        "oldFile":  "4.mp3",
+        "target":  "audio/qingrong/3.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "newLine":  4,
+        "oldFile":  "2.mp3",
+        "target":  "audio/qingrong/4.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "newLine":  5,
+        "oldFile":  "5.mp3",
+        "target":  "audio/qingrong/5.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "newLine":  1,
+        "oldFile":  "3.mp3",
+        "target":  "audio/aoxiaozhi/1.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "newLine":  2,
+        "oldFile":  "5.mp3",
+        "target":  "audio/aoxiaozhi/2.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "newLine":  3,
+        "oldFile":  "2.mp3",
+        "target":  "audio/aoxiaozhi/3.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "newLine":  4,
+        "oldFile":  "1.mp3",
+        "target":  "audio/aoxiaozhi/4.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "newLine":  5,
+        "oldFile":  "4.mp3",
+        "target":  "audio/aoxiaozhi/5.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "newLine":  1,
+        "oldFile":  "5.mp3",
+        "target":  "audio/jiaozhi/1.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "newLine":  2,
+        "oldFile":  "2.mp3",
+        "target":  "audio/jiaozhi/2.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "newLine":  3,
+        "oldFile":  "3.mp3",
+        "target":  "audio/jiaozhi/3.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "newLine":  4,
+        "oldFile":  "4.mp3",
+        "target":  "audio/jiaozhi/4.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "newLine":  5,
+        "oldFile":  "1.mp3",
+        "target":  "audio/jiaozhi/5.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "newLine":  1,
+        "oldFile":  "3.mp3",
+        "target":  "audio/xiaoman/1.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "newLine":  2,
+        "oldFile":  "4.mp3",
+        "target":  "audio/xiaoman/2.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "newLine":  3,
+        "oldFile":  "1.mp3",
+        "target":  "audio/xiaoman/3.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "newLine":  4,
+        "oldFile":  "2.mp3",
+        "target":  "audio/xiaoman/4.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "newLine":  5,
+        "oldFile":  "5.mp3",
+        "target":  "audio/xiaoman/5.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "newLine":  1,
+        "oldFile":  "2.mp3",
+        "target":  "audio/xiaonuo/1.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "newLine":  2,
+        "oldFile":  "1.mp3",
+        "target":  "audio/xiaonuo/2.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "newLine":  3,
+        "oldFile":  "5.mp3",
+        "target":  "audio/xiaonuo/3.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "newLine":  4,
+        "oldFile":  "4.mp3",
+        "target":  "audio/xiaonuo/4.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "newLine":  5,
+        "oldFile":  "3.mp3",
+        "target":  "audio/xiaonuo/5.mp3"
+    }
+]

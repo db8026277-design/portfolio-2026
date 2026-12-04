@@ -1,0 +1,242 @@
+﻿[
+    {
+        "role":  "qiaoxing",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-8039.mp3",
+        "target":  "audio/qiaoxing/1.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-7876.mp3",
+        "target":  "audio/qiaoxing/2.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-5130.mp3",
+        "target":  "audio/qiaoxing/3.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-3816.mp3",
+        "target":  "audio/qiaoxing/4.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-1359.mp3",
+        "target":  "audio/qiaoxing/5.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-9580.mp3",
+        "target":  "audio/cuocuo/1.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-9261.mp3",
+        "target":  "audio/cuocuo/2.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-6723.mp3",
+        "target":  "audio/cuocuo/3.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-5757.mp3",
+        "target":  "audio/cuocuo/4.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-2791.mp3",
+        "target":  "audio/cuocuo/5.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-9325.mp3",
+        "target":  "audio/fanxiao/1.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-8747.mp3",
+        "target":  "audio/fanxiao/2.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-7552.mp3",
+        "target":  "audio/fanxiao/3.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-6870.mp3",
+        "target":  "audio/fanxiao/4.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-2324.mp3",
+        "target":  "audio/fanxiao/5.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-7844.mp3",
+        "target":  "audio/qingrong/1.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-7316.mp3",
+        "target":  "audio/qingrong/2.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-6161.mp3",
+        "target":  "audio/qingrong/3.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-5430.mp3",
+        "target":  "audio/qingrong/4.mp3"
+    },
+    {
+        "role":  "qingrong",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-4511.mp3",
+        "target":  "audio/qingrong/5.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-8880.mp3",
+        "target":  "audio/aoxiaozhi/1.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-7192.mp3",
+        "target":  "audio/aoxiaozhi/2.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-7097.mp3",
+        "target":  "audio/aoxiaozhi/3.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-3938.mp3",
+        "target":  "audio/aoxiaozhi/4.mp3"
+    },
+    {
+        "role":  "aoxiaozhi",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-2471.mp3",
+        "target":  "audio/aoxiaozhi/5.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-8792.mp3",
+        "target":  "audio/jiaozhi/1.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-8548.mp3",
+        "target":  "audio/jiaozhi/2.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-5848.mp3",
+        "target":  "audio/jiaozhi/3.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-5260.mp3",
+        "target":  "audio/jiaozhi/4.mp3"
+    },
+    {
+        "role":  "jiaozhi",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-1247.mp3",
+        "target":  "audio/jiaozhi/5.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-7410.mp3",
+        "target":  "audio/xiaoman/1.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-6088.mp3",
+        "target":  "audio/xiaoman/2.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-5396.mp3",
+        "target":  "audio/xiaoman/3.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-4571.mp3",
+        "target":  "audio/xiaoman/4.mp3"
+    },
+    {
+        "role":  "xiaoman",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-4296.mp3",
+        "target":  "audio/xiaoman/5.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "line":  1,
+        "source":  "jimeng-2026-05-18-9938.mp3",
+        "target":  "audio/xiaonuo/1.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "line":  2,
+        "source":  "jimeng-2026-05-18-9165.mp3",
+        "target":  "audio/xiaonuo/2.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "line":  3,
+        "source":  "jimeng-2026-05-18-7002.mp3",
+        "target":  "audio/xiaonuo/3.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "line":  4,
+        "source":  "jimeng-2026-05-18-4430.mp3",
+        "target":  "audio/xiaonuo/4.mp3"
+    },
+    {
+        "role":  "xiaonuo",
+        "line":  5,
+        "source":  "jimeng-2026-05-18-4252.mp3",
+        "target":  "audio/xiaonuo/5.mp3"
+    }
+]

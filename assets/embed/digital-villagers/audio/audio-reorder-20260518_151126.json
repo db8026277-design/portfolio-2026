@@ -1,0 +1,92 @@
+﻿[
+    {
+        "role":  "fanxiao",
+        "newLine":  1,
+        "oldFile":  "5.mp3",
+        "target":  "audio/fanxiao/1.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "newLine":  2,
+        "oldFile":  "4.mp3",
+        "target":  "audio/fanxiao/2.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "newLine":  3,
+        "oldFile":  "3.mp3",
+        "target":  "audio/fanxiao/3.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "newLine":  4,
+        "oldFile":  "2.mp3",
+        "target":  "audio/fanxiao/4.mp3"
+    },
+    {
+        "role":  "fanxiao",
+        "newLine":  5,
+        "oldFile":  "1.mp3",
+        "target":  "audio/fanxiao/5.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "newLine":  1,
+        "oldFile":  "1.mp3",
+        "target":  "audio/qiaoxing/1.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "newLine":  2,
+        "oldFile":  "5.mp3",
+        "target":  "audio/qiaoxing/2.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "newLine":  3,
+        "oldFile":  "2.mp3",
+        "target":  "audio/qiaoxing/3.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "newLine":  4,
+        "oldFile":  "3.mp3",
+        "target":  "audio/qiaoxing/4.mp3"
+    },
+    {
+        "role":  "qiaoxing",
+        "newLine":  5,
+        "oldFile":  "4.mp3",
+        "target":  "audio/qiaoxing/5.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "newLine":  1,
+        "oldFile":  "1.mp3",
+        "target":  "audio/cuocuo/1.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "newLine":  2,
+        "oldFile":  "4.mp3",
+        "target":  "audio/cuocuo/2.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "newLine":  3,
+        "oldFile":  "5.mp3",
+        "target":  "audio/cuocuo/3.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "newLine":  4,
+        "oldFile":  "2.mp3",
+        "target":  "audio/cuocuo/4.mp3"
+    },
+    {
+        "role":  "cuocuo",
+        "newLine":  5,
+        "oldFile":  "3.mp3",
+        "target":  "audio/cuocuo/5.mp3"
+    }
+]
