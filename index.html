@@ -924,7 +924,7 @@ body.editing .sticker-el:hover .st-tools,body.editing .sticker-el:focus-within .
   <button class="emb-close" id="embClose">关闭 ✕</button>
   <div class="embed-frame-wrap">
     <div class="bar"><span id="embTitle">数字村民 · 互动网站</span><span>按需加载 · 点击角色可听配音</span></div>
-    <iframe id="embFrame" title="数字村民互动网站"></iframe>
+    <iframe id="embFrame" title="数字村民互动网站" allow="autoplay; camera; microphone"></iframe>
   </div>
 </div>
 
@@ -1833,7 +1833,7 @@ function openEmbedInline(stage){
   loading.innerHTML='正在载入「'+title+'」<br><span style="font-size:10px;color:#A99A84">按需轻量化加载，请稍候</span>';
   stage.appendChild(loading);
   const t=document.createElement('iframe');
-  t.className='embed-inline';t.title=title;
+  t.className='embed-inline';t.title=title;t.setAttribute('allow','autoplay; camera; microphone');
   /* 不能用 loading=lazy：画布用 transform 缩放，浏览器可能判定 iframe 不在视口而永不加载 → 永久白屏 */
   let settled=false;
   const showBar=()=>{
