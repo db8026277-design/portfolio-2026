@@ -1472,9 +1472,9 @@ function renderMobile(){
         <div class="m-edge"${epa('edge')}>${s.edge}</div>`;
     }else if(s.type==='embed'){
       body=`<div class="m-media embed-stage" data-embed-stage="${s.embed}" data-title="数字村民 · 互动网站" style="min-height:230px">
-          <div class="embed-wall">${s.wall.map(p=>`<img src="${p}" alt="角色氛围图">`).join('')}</div>
+          <div class="embed-wall">${s.wall.map(p=>`<img src="${p}" loading="lazy" alt="角色氛围图">`).join('')}</div>
           <div class="embed-veil"></div>
-          <button class="open-btn" data-embed-inline="${s.embed}" data-title="数字村民 · 互动网站">在这里打开互动网站 ↗</button>
+          <a class="open-btn" href="${s.embed}" target="_blank" rel="noopener" style="text-decoration:none">全屏打开互动网站 ↗</a>
         </div>
         <div class="m-title"${epa('title')}>${s.title.replace(/<br>/g,'')}</div>
         <div class="m-line"${epa('line')}>${s.line}</div>
@@ -1840,7 +1840,7 @@ function openEmbedInline(stage){
   const showBar=()=>{
     if(stage.querySelector('.embed-inline-bar'))return;
     const bar=document.createElement('div');bar.className='embed-inline-bar';
-    bar.innerHTML='<b>'+title+'</b><div style="display:flex;gap:8px;align-items:center"><span>原位预览</span><button type="button" data-embed-zoom>⤢ 放大全屏</button></div>';
+    bar.innerHTML='<b>'+title+'</b><div style="display:flex;gap:6px;align-items:center"><a href="'+src+'" target="_blank" rel="noopener" style="background:var(--orange-faint);color:var(--clay);border:1px solid #F0DFCF;border-radius:5px;padding:3px 8px;font:10px var(--sans);text-decoration:none">↗ 新标签</a><button type="button" data-embed-zoom>⤢ 放大全屏</button></div>';
     stage.appendChild(bar);
   };
   const finish=()=>{
